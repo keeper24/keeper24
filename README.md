@@ -30,7 +30,7 @@ external libraries — not even libft. Norminette compliant.
 Maze generator using an iterative recursive backtracker. Walls stored
 as 4-bit bitmasks per cell, so the hex output format falls out for
 free. Ships as an installable package (`mazegen`), stdlib only,
-data model, prototype. → **[Live demo](https://keeper24.github.io/bloomie_app/)**
+type-checked with mypy.
 
 ---
 
