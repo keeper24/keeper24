@@ -7,6 +7,20 @@ I write mostly Python and C
 
 ### Projects
 
+**[HideGlass](https://github.com/keeper24/hideglass)** · Swift
+Hides macOS menu bar icons behind one arrow. Older hiders broke in
+macOS 26, whose menu bar refuses the wide separator they relied on.
+Built on measurements of how the new menu bar lays out, overflows and
+refuses items, written up in the repo. Handles two displays of
+different widths (Sidecar). SwiftUI + AppKit, one file, built with
+`swiftc`, no Xcode project.
+
+**[PomoGlass](https://github.com/keeper24/pomoglass)** · Swift
+Pomodoro timer for the macOS menu bar, made of Liquid Glass. Session
+circles, alarm with notification actions, UI sounds synthesised in the
+app (no audio files), English and Turkish, VoiceOver support.
+Installs with Homebrew: `brew install --cask keeper24/tap/pomoglass`
+
 **[push_swap](https://github.com/keeper24/push_swap)** · C
 Sorts integers across two stacks using a minimal instruction set.
 Turk sort with cost-based reinsertion, doubly-linked lists, zero
@@ -28,7 +42,7 @@ data model, prototype. → **[Live demo](https://keeper24.github.io/bloomie_app/
 
 ### Tools
 
-C · Python · JavaScript · HTML/CSS 
+C · Python · Swift · JavaScript · HTML/CSS
 Git · Make · Linux · TOML · Figma
 
 ---
